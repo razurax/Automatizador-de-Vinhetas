@@ -1,0 +1,21 @@
+AUTOMATIZADOR DE VINHETAS — GERAR EXE WINDOWS
+
+Este pacote está preparado para gerar o executável em um computador Windows temporário do GitHub Actions. Assim, o computador de destino não precisa ter Python nem FFmpeg instalados.
+
+PASSOS
+1. Entre em https://github.com e crie uma conta, se ainda não tiver.
+2. Crie um repositório novo (New repository). Pode ser privado.
+3. Extraia este ZIP no computador.
+4. Envie TODOS os arquivos e pastas extraídos para o repositório. É importante enviar também a pasta oculta .github e seu conteúdo.
+5. No GitHub, abra a aba Actions.
+6. Se aparecer uma confirmação para habilitar Actions, habilite.
+7. Abra a execução “Build Windows EXE” e aguarde ficar verde (sucesso).
+8. Na execução concluída, procure Artifacts e baixe “Automatizador_de_Vinhetas-Windows-x64”.
+9. Extraia o ZIP baixado. Dentro estará Automatizador_de_Vinhetas.exe.
+
+OBSERVAÇÕES
+- O executável é gerado por um Windows 64 bits na nuvem.
+- O FFmpeg é incluído no executável; não deve ser instalado separadamente no PC de destino.
+- O programa não precisa de Python no PC de destino.
+- O Windows pode exibir aviso do SmartScreen por o EXE não ter assinatura digital. Isso é diferente de exigir executar como administrador.
+- Não execute o programa como administrador. Se o Windows pedir isso sempre, é necessário corrigir a configuração/política do Windows separadamente.
